@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 150" role="img" aria-labelledby="title desc">
+  <title id="title">Superintendencia de Industria y Comercio</title>
+  <desc id="desc">Logo institucional de la Superintendencia de Industria y Comercio</desc>
+  <rect width="680" height="150" rx="10" fill="#ffffff"/>
+  <g transform="translate(30 28)">
+    <circle cx="42" cy="32" r="30" fill="#f6a800"/>
+    <circle cx="35" cy="19" r="9" fill="#ffffff"/>
+    <path d="M32 36h13v43H32z" fill="#ffffff"/>
+    <path d="M62 19c-17 2-30 15-30 33s13 31 30 33c-9-8-14-18-14-33s5-25 14-33Z" fill="#ffffff"/>
+    <text x="100" y="45" fill="#2d1a5c" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Industria y Comercio</text>
+    <rect x="100" y="61" width="470" height="5" rx="3" fill="#f6a800"/>
+    <text x="100" y="98" fill="#2d1a5c" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="8">SUPERINTENDENCIA</text>
+  </g>
+</svg>

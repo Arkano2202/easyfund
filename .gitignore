@@ -1,0 +1,7 @@
+landing-page/config/.env
+landing-page/storage/cache/*
+!landing-page/storage/cache/.gitkeep
+
+.DS_Store
+Thumbs.db
+*.log

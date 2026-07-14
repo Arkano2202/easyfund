@@ -1,0 +1,10 @@
+.git
+.gitignore
+Dockerfile
+README.md
+database.sql
+*.log
+node_modules
+vendor
+tmp
+cache
